@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imagen Centrada</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh; /* Asegura que ocupe al menos el alto completo de la ventana */
+            margin: 0;
+            background-color: #f0f0f0; /* Color de fondo opcional para ver el centrado */
+        }
+
+        img {
+            max-width: 100%; /* Asegura que la imagen no se desborde en pantallas pequeñas */
+            height: auto; /* Mantiene la relación de aspecto */
+            display: block; /* Elimina espacio extra debajo de la imagen si lo hubiera */
+        }
+    </style>
+</head>
+<body>
+    <img src="1.jpg" alt="Descripción de la imagen">
+</body>
+</html>
